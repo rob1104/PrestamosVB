@@ -1,0 +1,6 @@
+Line 22: Class MSComDlg.CommonDialog of control CFoto was not a loaded control class.
+Line 29: Class TabDlg.SSTab of control DatosCliente was not a loaded control class.
+Line 500: Class MSAdodcLib.Adodc of control Data1 was not a loaded control class.
+Line 547: Class MSDataGridLib.DataGrid of control DataGrid1 was not a loaded control class.
+Line 623: Class MSComctlLib.Toolbar of control Toolbar1 was not a loaded control class.
+Line 673: Class MSComctlLib.ImageList of control ImageList1 was not a loaded control class.
